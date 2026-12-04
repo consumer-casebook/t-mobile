@@ -1,5 +1,29 @@
 # T-Mobile
 
+## Current status — 2026-DEC-04
+
+**Open: good-faith plan arrangement offered; incident-report investigation and callback expected December 19, 2026.**
+
+During the December 4 call, John discussed the two disputed increases and the request to restore the original grandfathered $60 pricing. The customer regards the new plan arrangement and temporary credits as a good-faith gesture and appreciates John's effort to investigate.
+
+| Item | December 4 call notes |
+| --- | --- |
+| New plan arrangement | T-Mix Saver w/ 55+ Savings, arranged through the T-Life app with screen sharing |
+| Quoted monthly amount | $71.86 for two lines, including taxes, fees, and AutoPay |
+| Temporary goodwill credit | $10 per month for the next six months ($60 total) |
+| Investigation | John said he would open an incident report and, according to the customer's follow-up, was staying up late to prepare and file it |
+| Expected follow-up | Callback and incident-report investigation results on **2026-DEC-19** |
+
+The notes record the $71.86 quote and the separate $10 monthly credit; written confirmation should establish whether the quote is before or after that credit, when the plan and credits take effect, and what the ongoing price will be after the six months. The incident-report reference number and filing confirmation are also pending.
+
+John described benefits including AAA, Netflix, and discounted Apple service. The customer explained that the priority is honoring the original grandfathered pricing rather than obtaining additional benefits. The call notes also record tenure since 2021 on the current account and about ten years on another account; the original 55+ enrollment date and agreement still need confirmation.
+
+The **$298 historical recurring-overcharge request** and the request to restore the original pricing remain open for investigation. The new plan arrangement and future monthly credits are recorded as an interim good-faith response, with the outcome expected at the December 19 follow-up.
+
+Sources: [December 4 call notes in commit c0a7b5b](https://github.com/consumer-casebook/t-mobile/commit/c0a7b5b6cb87b95191766852242b450cde64fc1f); [call recording](2026-12-04%20T-Mobile%20Call%20with%20John.m4a); customer's subsequent clarification about John's effort and the expected investigation results.
+
+## Background and outstanding grievances
+
 **Issue: Disputed recurring price increases and an unauthorized plan change despite the original $60 monthly pricing commitment.**
 
 - We enrolled in a two-line senior plan represented to us as $60 per month for life, with the applicable bank-payment/AutoPay discount. We dispute the subsequent increases and request that T-Mobile honor the original pricing commitment.

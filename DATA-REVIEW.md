@@ -57,7 +57,7 @@ All visible dates, times, payment amounts, payment reference numbers, bill descr
 
 ## Calculation
 
-The disputed baseline is the customer's stated $60 monthly agreement. The original enrollment terms remain to be supplied.
+The disputed baseline is the customer's stated $60 monthly agreement. Verified 2017 T-Mobile marketing supports the two-line $60 AutoPay offer and customer-controlled pricing representation; see [PUBLIC-SOURCES.md](PUBLIC-SOURCES.md). The account-specific enrollment date and terms remain to be supplied.
 
 | Component | Calculation | Amount |
 | --- | --- | ---: |

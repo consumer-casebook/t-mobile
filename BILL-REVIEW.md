@@ -47,7 +47,7 @@ All 18 bill totals match both their captured notification amounts and their corr
 
 The recurring refund request stays **$298**: $210 across December 2024–August 2026 payment months, plus $88 across September–December 2026. The $9.60 is no longer labeled unexplained and is excluded. The $307.60 cash excess over a $60 baseline in those 25 months includes that usage amount and must not be presented as the recurring refund claim.
 
-The PDFs establish $70 net ONE 55 pricing during June 2025–July 2026 bills and $82 net Signature 55+ pricing during August–November 2026 bills. They do not establish the original $60 lifetime contract or independently prove lack of customer authorization. Outstanding records are:
+The PDFs establish $70 net ONE 55 pricing during June 2025–July 2026 bills and $82 net Signature 55+ pricing during August–November 2026 bills. They do not establish the original $60 lifetime contract or independently prove lack of customer authorization. The subsequently verified [2017 public marketing](PUBLIC-SOURCES.md) supports the stated $60 offer and customer-controlled pricing representation; account-specific enrollment evidence is still needed. Outstanding records are:
 
 - Original enrollment confirmation and applicable lifetime-price terms; earlier records explaining the initial move from $60 to $70.
 - The June 29, 2026 notice, delivery record, plan-change basis, and any customer authorization/consent records.

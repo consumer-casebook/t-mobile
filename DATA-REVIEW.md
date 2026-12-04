@@ -2,6 +2,10 @@
 
 Reviewed the customer's seven screenshots against the existing README. This review compares the supplied captures; it does not independently access the signed-in T-Mobile account or establish that the site's history is complete.
 
+## Bill PDF availability — customer update, 2026-DEC-04
+
+The customer reports uploading PDF copies of bills wherever downloads were available, in a GitHub folder. The folder location and PDF inventory have not yet been verified. The missing bill-notification entries listed below concern the account activity captures; they do not establish that corresponding PDF bills are unavailable. Itemized PDF review remains pending and may resolve the unexplained charges.
+
 ## Capture inventory
 
 Screenshot numbering below follows attachment order and image contents. Images 1–3 show 2026; images 4–5 show the previous-year results; image 6 shows 2024; image 7 shows the filter menu and account overview. The original screenshots were supplied in the conversation and have not been uploaded to this public repository.
